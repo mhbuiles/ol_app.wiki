@@ -1,0 +1,11 @@
+Just a few screenshots for both desktop and mobile.
+<img width="1792" alt="Screenshot 2024-03-22 at 10 37 38" src="https://github.com/mhbuiles/ol_app/assets/67719821/3815fba2-a55c-4eb8-b413-5a974128c423">
+<img width="1792" alt="Screenshot 2024-03-22 at 10 37 55" src="https://github.com/mhbuiles/ol_app/assets/67719821/349c6b4f-efc6-4223-a794-37f1588e1a28">
+<img width="892" alt="Screenshot 2024-03-22 at 10 38 21" src="https://github.com/mhbuiles/ol_app/assets/67719821/74170da3-1302-45ec-86df-214c0870e1a6">
+<img width="1792" alt="Screenshot 2024-03-22 at 10 38 31" src="https://github.com/mhbuiles/ol_app/assets/67719821/2fbded15-7166-497d-8a18-b8e64788a9bc">
+<img width="1792" alt="Screenshot 2024-03-22 at 10 38 47" src="https://github.com/mhbuiles/ol_app/assets/67719821/1c5afcd7-e275-466c-866f-7b96c266c3cd">
+<img width="378" alt="Screenshot 2024-03-22 at 10 39 04" src="https://github.com/mhbuiles/ol_app/assets/67719821/0d888da1-7d21-4c06-94ee-17908cf8a7ba">
+<img width="375" alt="Screenshot 2024-03-22 at 10 39 18" src="https://github.com/mhbuiles/ol_app/assets/67719821/a9c8ad47-463a-4cf3-b1d8-0ff6180ea134">
+<img width="372" alt="Screenshot 2024-03-22 at 10 39 27" src="https://github.com/mhbuiles/ol_app/assets/67719821/13162cad-e1ee-469d-a706-d14c4e1e1ad7">
+<img width="573" alt="Screenshot 2024-03-22 at 10 39 57" src="https://github.com/mhbuiles/ol_app/assets/67719821/a66f99f9-228e-45b4-9aeb-954a8d7d0ba9">
+<img width="377" alt="Screenshot 2024-03-22 at 10 40 13" src="https://github.com/mhbuiles/ol_app/assets/67719821/ef127f42-2fd4-4584-a041-8b0d2a03ed9c">
